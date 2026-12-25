@@ -1,29 +1,5 @@
 # MyÚčto.cz
 
-[![License: MIT + Commercial](https://img.shields.io/badge/License-MIT%20%2B%20Commercial-6f42c1.svg)](LICENCE.txt)
-[![PHP 8.5+](https://img.shields.io/badge/PHP-8.5+-777BB4?logo=php&logoColor=white)](https://www.php.net/)
-[![MariaDB 11.8+](https://img.shields.io/badge/MariaDB-11.8+-003545?logo=mariadb&logoColor=white)](https://mariadb.org/)
-[![Vue 3](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
-[![Docker](https://img.shields.io/badge/Docker-multi--arch-2496ED?logo=docker&logoColor=white)](https://github.com/radekhulan/myucto/pkgs/container/myucto)
-
-> [!CAUTION]
-> ## ⚠️ Zdrojové kódy jsou veřejné, ale MyÚčto.cz NENÍ open-source
->
-> **Kromě menší části převzaté z projektu MyInvoice pod licencí MIT podléhá
-> MyÚčto.cz komerční licenci.**
->
-> **Bez zakoupené komerční licence NENÍ dovoleno tyto zdrojové kódy používat,
-> kopírovat, upravovat ani z nich vytvářet odvozená díla pro jakékoli použití
-> mimo samotný produkt MyÚčto.cz.** Veřejně dostupný kód není udělením licence.
-> Podrobnosti uvádí článek 3 souboru [LICENCE.txt](LICENCE.txt), o komerční
-> licenci se domluvíte přes [myucto.cz](https://myucto.cz/).
-
-Bezplatná část MyÚčto zůstává navždy zdarma a plně použitelná i bez aktivní
-licence. Komerční licence přidává podvojné účetnictví, účetní nástroje
-a uzávěrky, sklad a napojení e-shopu, evidenci majetku, EPO podání a archív
-a rozšířené opravy DPH (§ 74b, § 43, § 46 a § 79). Celý rozsah lze prvních
-60 dní bezplatně vyzkoušet.
-
 ### Účetnictví od dokladu po uzávěrku. Vaše data, vaše servery.
 
 **MyÚčto.cz vede firmu celým účetním cyklem — od prvního dokladu a bankovní
